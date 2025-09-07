@@ -1,0 +1,7 @@
+# Name,     Type,   SubType, Offset,  Size,     Flags
+nvs,        data,   nvs,     0x9000,  0x19000, ,# 100kB
+spiffs,     data,   spiffs,  0x22000, 0x79000, ,# 484kB
+otadata,    data,   ota,     0x9B000, 0x2000,  ,# 8kB
+phy_init,   data,   phy,     0x9D000, 0x1000,  ,# 4kB
+ota_0,      0,      ota_0,   0xA0000, 0x190000, ,# 1.6MB
+ota_1,      0,      ota_1,   0x230000, 0x190000, ,# 1.6MB
